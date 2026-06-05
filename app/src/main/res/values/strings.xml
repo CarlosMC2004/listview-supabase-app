@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ListviewGlideSupabase</string>
+
+    <string-array name="opcionesSemestre">
+        <item>Primer Semestre</item>
+        <item>Segundo Semestre</item>
+        <item>Tercer Semestre</item>
+        <item>Cuarto Semestre</item>
+        <item>Quinto Semestre</item>
+        <item>Sexto</item> <item>Séptimo Semestre</item>
+        <item>Octavo Semestre</item>
+        <item>Noveno Semestre</item>
+        <item>Décimo Semestre</item>
+    </string-array>
+
+    <string-array name="opcionesMaterias">
+        <item>Aplicaciones Móviles</item>
+        <item>Ingeniería de Software</item>
+        <item>Sistemas Operativos</item>
+        <item>Bases de Datos Avanzadas</item>
+    </string-array>
+</resources>
